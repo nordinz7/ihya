@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Sunnah Reminder",
+    "slug": "sunnah-reminder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "sunnah-reminder",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nordinz7.sunnahreminder"
+    },
+    "android": {
+      "package": "com.nordinz7.sunnahreminder"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Sunnah Reminder uses your location to match your JAKIM prayer zone."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
