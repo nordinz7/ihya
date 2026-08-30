@@ -12,7 +12,11 @@
       "bundleIdentifier": "com.nordinz7.sunnahreminder"
     },
     "android": {
-      "package": "com.nordinz7.sunnahreminder"
+      "package": "com.nordinz7.sunnahreminder",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
     },
     "plugins": [
       "expo-router",
@@ -26,6 +30,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4d287295-3824-4336-8029-b9a41e3ddc6c"
+      }
+    },
+    "owner": "nordindev"
   }
 }
